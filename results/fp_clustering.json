@@ -1,0 +1,499 @@
+{
+ "threshold": 0.09926766902208328,
+ "slides_with_2plus_fp_tiles": 61,
+ "test_negatives": 80,
+ "observed_pairs": 388,
+ "expected_pairs": 66.96600000000001,
+ "ratio": 5.793985007317145,
+ "slides_p_below_0_05": 37,
+ "per_slide": [
+  {
+   "slide": "test_005",
+   "tiles": 574,
+   "fp_tiles": 4,
+   "pairs": 0,
+   "expected": 0.062,
+   "p": 1.0
+  },
+  {
+   "slide": "test_006",
+   "tiles": 1736,
+   "fp_tiles": 10,
+   "pairs": 1,
+   "expected": 0.18,
+   "p": 0.15568862275449102
+  },
+  {
+   "slide": "test_009",
+   "tiles": 1039,
+   "fp_tiles": 21,
+   "pairs": 3,
+   "expected": 1.314,
+   "p": 0.13572854291417166
+  },
+  {
+   "slide": "test_012",
+   "tiles": 1212,
+   "fp_tiles": 26,
+   "pairs": 8,
+   "expected": 1.854,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_014",
+   "tiles": 2060,
+   "fp_tiles": 25,
+   "pairs": 11,
+   "expected": 0.97,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_015",
+   "tiles": 641,
+   "fp_tiles": 3,
+   "pairs": 1,
+   "expected": 0.038,
+   "p": 0.03992015968063872
+  },
+  {
+   "slide": "test_018",
+   "tiles": 600,
+   "fp_tiles": 9,
+   "pairs": 4,
+   "expected": 0.336,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_019",
+   "tiles": 3114,
+   "fp_tiles": 56,
+   "pairs": 12,
+   "expected": 3.452,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_020",
+   "tiles": 217,
+   "fp_tiles": 3,
+   "pairs": 1,
+   "expected": 0.084,
+   "p": 0.07984031936127745
+  },
+  {
+   "slide": "test_022",
+   "tiles": 1871,
+   "fp_tiles": 21,
+   "pairs": 9,
+   "expected": 0.84,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_023",
+   "tiles": 1687,
+   "fp_tiles": 11,
+   "pairs": 0,
+   "expected": 0.236,
+   "p": 1.0
+  },
+  {
+   "slide": "test_024",
+   "tiles": 627,
+   "fp_tiles": 4,
+   "pairs": 2,
+   "expected": 0.06,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_025",
+   "tiles": 207,
+   "fp_tiles": 2,
+   "pairs": 1,
+   "expected": 0.026,
+   "p": 0.027944111776447105
+  },
+  {
+   "slide": "test_028",
+   "tiles": 1897,
+   "fp_tiles": 4,
+   "pairs": 0,
+   "expected": 0.03,
+   "p": 1.0
+  },
+  {
+   "slide": "test_031",
+   "tiles": 2930,
+   "fp_tiles": 41,
+   "pairs": 11,
+   "expected": 2.158,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_032",
+   "tiles": 2271,
+   "fp_tiles": 12,
+   "pairs": 4,
+   "expected": 0.204,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_034",
+   "tiles": 752,
+   "fp_tiles": 19,
+   "pairs": 4,
+   "expected": 1.298,
+   "p": 0.04790419161676647
+  },
+  {
+   "slide": "test_035",
+   "tiles": 1439,
+   "fp_tiles": 9,
+   "pairs": 2,
+   "expected": 0.186,
+   "p": 0.01996007984031936
+  },
+  {
+   "slide": "test_036",
+   "tiles": 1099,
+   "fp_tiles": 10,
+   "pairs": 1,
+   "expected": 0.264,
+   "p": 0.24151696606786427
+  },
+  {
+   "slide": "test_039",
+   "tiles": 241,
+   "fp_tiles": 2,
+   "pairs": 0,
+   "expected": 0.028,
+   "p": 1.0
+  },
+  {
+   "slide": "test_041",
+   "tiles": 1573,
+   "fp_tiles": 4,
+   "pairs": 0,
+   "expected": 0.036,
+   "p": 1.0
+  },
+  {
+   "slide": "test_042",
+   "tiles": 5666,
+   "fp_tiles": 13,
+   "pairs": 5,
+   "expected": 0.108,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_043",
+   "tiles": 665,
+   "fp_tiles": 10,
+   "pairs": 1,
+   "expected": 0.468,
+   "p": 0.3712574850299401
+  },
+  {
+   "slide": "test_044",
+   "tiles": 819,
+   "fp_tiles": 40,
+   "pairs": 29,
+   "expected": 6.924,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_045",
+   "tiles": 736,
+   "fp_tiles": 17,
+   "pairs": 5,
+   "expected": 1.298,
+   "p": 0.013972055888223553
+  },
+  {
+   "slide": "test_047",
+   "tiles": 1188,
+   "fp_tiles": 8,
+   "pairs": 0,
+   "expected": 0.162,
+   "p": 1.0
+  },
+  {
+   "slide": "test_050",
+   "tiles": 1856,
+   "fp_tiles": 8,
+   "pairs": 7,
+   "expected": 0.098,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_053",
+   "tiles": 3538,
+   "fp_tiles": 70,
+   "pairs": 53,
+   "expected": 4.93,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_054",
+   "tiles": 1214,
+   "fp_tiles": 9,
+   "pairs": 4,
+   "expected": 0.186,
+   "p": 0.003992015968063872
+  },
+  {
+   "slide": "test_055",
+   "tiles": 623,
+   "fp_tiles": 10,
+   "pairs": 1,
+   "expected": 0.416,
+   "p": 0.3413173652694611
+  },
+  {
+   "slide": "test_056",
+   "tiles": 2021,
+   "fp_tiles": 26,
+   "pairs": 15,
+   "expected": 1.104,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_057",
+   "tiles": 549,
+   "fp_tiles": 2,
+   "pairs": 1,
+   "expected": 0.002,
+   "p": 0.003992015968063872
+  },
+  {
+   "slide": "test_058",
+   "tiles": 2362,
+   "fp_tiles": 4,
+   "pairs": 1,
+   "expected": 0.02,
+   "p": 0.021956087824351298
+  },
+  {
+   "slide": "test_059",
+   "tiles": 1498,
+   "fp_tiles": 8,
+   "pairs": 1,
+   "expected": 0.142,
+   "p": 0.13373253493013973
+  },
+  {
+   "slide": "test_060",
+   "tiles": 496,
+   "fp_tiles": 2,
+   "pairs": 0,
+   "expected": 0.012,
+   "p": 1.0
+  },
+  {
+   "slide": "test_062",
+   "tiles": 431,
+   "fp_tiles": 3,
+   "pairs": 1,
+   "expected": 0.036,
+   "p": 0.03792415169660679
+  },
+  {
+   "slide": "test_063",
+   "tiles": 1527,
+   "fp_tiles": 47,
+   "pairs": 29,
+   "expected": 4.668,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_067",
+   "tiles": 2129,
+   "fp_tiles": 8,
+   "pairs": 2,
+   "expected": 0.1,
+   "p": 0.007984031936127744
+  },
+  {
+   "slide": "test_076",
+   "tiles": 1821,
+   "fp_tiles": 16,
+   "pairs": 3,
+   "expected": 0.418,
+   "p": 0.00998003992015968
+  },
+  {
+   "slide": "test_077",
+   "tiles": 2400,
+   "fp_tiles": 39,
+   "pairs": 19,
+   "expected": 2.1,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_080",
+   "tiles": 1333,
+   "fp_tiles": 11,
+   "pairs": 7,
+   "expected": 0.286,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_081",
+   "tiles": 1177,
+   "fp_tiles": 14,
+   "pairs": 1,
+   "expected": 0.566,
+   "p": 0.4311377245508982
+  },
+  {
+   "slide": "test_085",
+   "tiles": 607,
+   "fp_tiles": 22,
+   "pairs": 11,
+   "expected": 2.47,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_086",
+   "tiles": 1404,
+   "fp_tiles": 8,
+   "pairs": 0,
+   "expected": 0.154,
+   "p": 1.0
+  },
+  {
+   "slide": "test_088",
+   "tiles": 680,
+   "fp_tiles": 6,
+   "pairs": 2,
+   "expected": 0.146,
+   "p": 0.007984031936127744
+  },
+  {
+   "slide": "test_091",
+   "tiles": 446,
+   "fp_tiles": 9,
+   "pairs": 2,
+   "expected": 0.444,
+   "p": 0.05788423153692615
+  },
+  {
+   "slide": "test_093",
+   "tiles": 927,
+   "fp_tiles": 7,
+   "pairs": 0,
+   "expected": 0.144,
+   "p": 1.0
+  },
+  {
+   "slide": "test_095",
+   "tiles": 1268,
+   "fp_tiles": 19,
+   "pairs": 7,
+   "expected": 1.056,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_098",
+   "tiles": 1488,
+   "fp_tiles": 22,
+   "pairs": 4,
+   "expected": 0.964,
+   "p": 0.013972055888223553
+  },
+  {
+   "slide": "test_100",
+   "tiles": 2014,
+   "fp_tiles": 15,
+   "pairs": 5,
+   "expected": 0.338,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_101",
+   "tiles": 1818,
+   "fp_tiles": 15,
+   "pairs": 3,
+   "expected": 0.384,
+   "p": 0.007984031936127744
+  },
+  {
+   "slide": "test_103",
+   "tiles": 1007,
+   "fp_tiles": 4,
+   "pairs": 0,
+   "expected": 0.02,
+   "p": 1.0
+  },
+  {
+   "slide": "test_109",
+   "tiles": 1351,
+   "fp_tiles": 8,
+   "pairs": 2,
+   "expected": 0.116,
+   "p": 0.011976047904191617
+  },
+  {
+   "slide": "test_111",
+   "tiles": 348,
+   "fp_tiles": 5,
+   "pairs": 1,
+   "expected": 0.116,
+   "p": 0.11377245508982035
+  },
+  {
+   "slide": "test_120",
+   "tiles": 2282,
+   "fp_tiles": 7,
+   "pairs": 0,
+   "expected": 0.054,
+   "p": 1.0
+  },
+  {
+   "slide": "test_125",
+   "tiles": 1851,
+   "fp_tiles": 7,
+   "pairs": 1,
+   "expected": 0.09,
+   "p": 0.09181636726546906
+  },
+  {
+   "slide": "test_126",
+   "tiles": 1661,
+   "fp_tiles": 4,
+   "pairs": 0,
+   "expected": 0.026,
+   "p": 1.0
+  },
+  {
+   "slide": "test_127",
+   "tiles": 3299,
+   "fp_tiles": 144,
+   "pairs": 72,
+   "expected": 21.072,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_128",
+   "tiles": 434,
+   "fp_tiles": 2,
+   "pairs": 1,
+   "expected": 0.014,
+   "p": 0.015968063872255488
+  },
+  {
+   "slide": "test_129",
+   "tiles": 514,
+   "fp_tiles": 16,
+   "pairs": 17,
+   "expected": 1.646,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_130",
+   "tiles": 906,
+   "fp_tiles": 3,
+   "pairs": 0,
+   "expected": 0.012,
+   "p": 1.0
+  }
+ ]
+}

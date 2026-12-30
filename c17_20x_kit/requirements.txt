@@ -1,0 +1,12 @@
+numpy>=2.0
+torch>=2.5
+transformers>=4.45
+safetensors>=0.4
+requests>=2.31
+fsspec>=2024.6
+aiohttp>=3.9
+tifffile>=2024.8
+imagecodecs>=2024.6
+scikit-learn>=1.4
+jax>=0.4.30
+optax>=0.2.2

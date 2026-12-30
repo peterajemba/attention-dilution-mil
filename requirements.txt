@@ -1,0 +1,12 @@
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.10.0
+scikit-image==0.26.0
+jax==0.12.2
+optax==0.2.9
+tifffile==2026.12.12
+imagecodecs==2026.11.11
+fsspec
+aiohttp
+requests
+matplotlib

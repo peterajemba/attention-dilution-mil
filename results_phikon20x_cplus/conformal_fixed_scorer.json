@@ -1,0 +1,90 @@
+{
+ "attention logit | one group | official split": {
+  "cov_neg": 0.9701298701298702,
+  "cov_pos": 0.7306122448979593,
+  "cov_micro": 0.6083333333333332,
+  "cov_macro": 0.9642857142857142,
+  "refer": 0.2448412698412698,
+  "refer_neg": 0.29870129870129875,
+  "refer_micro": 0.2791666666666667,
+  "refer_macro": 0.011904761904761904,
+  "wrong_confident": 0.12063492063492062
+ },
+ "attention logit | one group | random re-splits": {
+  "cov_neg": 0.9083972792939127,
+  "cov_pos": 0.8937626604666283,
+  "cov_micro": 0.8378296538934198,
+  "cov_macro": 0.9920184815184815,
+  "refer": 0.30891472868217057,
+  "refer_neg": 0.4196761352986744,
+  "refer_micro": 0.2289811518456391,
+  "refer_macro": 0.017705619412515965,
+  "wrong_confident": 0.09728682170542635
+ },
+ "attention logit | size bands 0 / 1-9 / 10+ | official split": {
+  "cov_neg": 0.9902597402597403,
+  "cov_pos": 0.8816326530612244,
+  "cov_micro": 0.7979166666666666,
+  "cov_macro": 1.0,
+  "refer": 0.7218253968253967,
+  "refer_neg": 0.7746753246753246,
+  "refer_micro": 0.6520833333333335,
+  "refer_macro": 0.6,
+  "wrong_confident": 0.05198412698412699
+ },
+ "attention logit | size bands 0 / 1-9 / 10+ | random re-splits": {
+  "cov_neg": 0.9192242224077777,
+  "cov_pos": 0.9319892637992944,
+  "cov_micro": 0.9018676753552187,
+  "cov_macro": 0.9797718171522518,
+  "refer": 0.5627906976744187,
+  "refer_neg": 0.7090895812930246,
+  "refer_micro": 0.44498032763312895,
+  "refer_macro": 0.1452598858256753,
+  "wrong_confident": 0.0755813953488372
+ },
+ "dilution-aware | one group | official split": {
+  "cov_neg": 0.9675324675324676,
+  "cov_pos": 0.7795918367346939,
+  "cov_micro": 0.6875000000000001,
+  "cov_macro": 0.9714285714285713,
+  "refer": 0.31507936507936507,
+  "refer_neg": 0.3837662337662338,
+  "refer_micro": 0.3541666666666667,
+  "refer_macro": 0.019047619047619046,
+  "wrong_confident": 0.10515873015873016
+ },
+ "dilution-aware | one group | random re-splits": {
+  "cov_neg": 0.9108866385276059,
+  "cov_pos": 0.9049302646777345,
+  "cov_micro": 0.8563678792471896,
+  "cov_macro": 0.984995791245791,
+  "refer": 0.34651162790697676,
+  "refer_neg": 0.4676953669115588,
+  "refer_micro": 0.25759777833915765,
+  "refer_macro": 0.02094305812841282,
+  "wrong_confident": 0.09186046511627907
+ },
+ "dilution-aware | size bands 0 / 1-9 / 10+ | official split": {
+  "cov_neg": 0.9785714285714286,
+  "cov_pos": 0.8918367346938775,
+  "cov_micro": 0.8208333333333332,
+  "cov_macro": 1.0,
+  "refer": 0.675,
+  "refer_neg": 0.7558441558441558,
+  "refer_micro": 0.6208333333333335,
+  "refer_macro": 0.4261904761904761,
+  "wrong_confident": 0.05515873015873015
+ },
+ "dilution-aware | size bands 0 / 1-9 / 10+ | random re-splits": {
+  "cov_neg": 0.9245865866499854,
+  "cov_pos": 0.9105736277149846,
+  "cov_micro": 0.8691907960445995,
+  "cov_macro": 0.9763293650793651,
+  "refer": 0.5515503875968992,
+  "refer_neg": 0.7309431455276811,
+  "refer_micro": 0.36869708830554726,
+  "refer_macro": 0.12015487386177037,
+  "wrong_confident": 0.08023255813953488
+ }
+}

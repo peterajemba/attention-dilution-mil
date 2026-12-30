@@ -1,0 +1,20 @@
+{
+ "total_tiles": 618321,
+ "devices": {
+  "mps": {
+   "seconds_per_tile": 0.031267856061458585,
+   "hours_full_run": 5.370436674382537,
+   "cosine_median": 0.9999879002571106,
+   "cosine_min": 0.9999536275863647,
+   "tiles": 320
+  },
+  "cpu": {
+   "seconds_per_tile": 0.5302286721765995,
+   "hours_full_run": 91.06986744691866,
+   "cosine_median": 0.9999985098838806,
+   "cosine_min": 0.9999960660934448,
+   "tiles": 320
+  }
+ },
+ "use_device": "mps"
+}

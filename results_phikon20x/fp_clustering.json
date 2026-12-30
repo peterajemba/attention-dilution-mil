@@ -1,0 +1,491 @@
+{
+ "threshold": -0.4223780333995819,
+ "slides_with_2plus_fp_tiles": 60,
+ "test_negatives": 80,
+ "observed_pairs": 312,
+ "expected_pairs": 73.08999999999999,
+ "ratio": 4.268709809823506,
+ "slides_p_below_0_05": 30,
+ "per_slide": [
+  {
+   "slide": "test_006",
+   "tiles": 1736,
+   "fp_tiles": 12,
+   "pairs": 3,
+   "expected": 0.274,
+   "p": 0.00998003992015968
+  },
+  {
+   "slide": "test_009",
+   "tiles": 1039,
+   "fp_tiles": 6,
+   "pairs": 0,
+   "expected": 0.094,
+   "p": 1.0
+  },
+  {
+   "slide": "test_012",
+   "tiles": 1212,
+   "fp_tiles": 19,
+   "pairs": 1,
+   "expected": 0.858,
+   "p": 0.5948103792415169
+  },
+  {
+   "slide": "test_014",
+   "tiles": 2060,
+   "fp_tiles": 38,
+   "pairs": 8,
+   "expected": 2.286,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_015",
+   "tiles": 641,
+   "fp_tiles": 2,
+   "pairs": 0,
+   "expected": 0.018,
+   "p": 1.0
+  },
+  {
+   "slide": "test_019",
+   "tiles": 3114,
+   "fp_tiles": 20,
+   "pairs": 3,
+   "expected": 0.408,
+   "p": 0.005988023952095809
+  },
+  {
+   "slide": "test_020",
+   "tiles": 217,
+   "fp_tiles": 2,
+   "pairs": 1,
+   "expected": 0.024,
+   "p": 0.02594810379241517
+  },
+  {
+   "slide": "test_022",
+   "tiles": 1871,
+   "fp_tiles": 51,
+   "pairs": 24,
+   "expected": 4.73,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_023",
+   "tiles": 1687,
+   "fp_tiles": 2,
+   "pairs": 0,
+   "expected": 0.006,
+   "p": 1.0
+  },
+  {
+   "slide": "test_024",
+   "tiles": 627,
+   "fp_tiles": 2,
+   "pairs": 0,
+   "expected": 0.004,
+   "p": 1.0
+  },
+  {
+   "slide": "test_028",
+   "tiles": 1897,
+   "fp_tiles": 6,
+   "pairs": 2,
+   "expected": 0.058,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_031",
+   "tiles": 2930,
+   "fp_tiles": 117,
+   "pairs": 52,
+   "expected": 16.968,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_032",
+   "tiles": 2271,
+   "fp_tiles": 11,
+   "pairs": 2,
+   "expected": 0.18,
+   "p": 0.011976047904191617
+  },
+  {
+   "slide": "test_034",
+   "tiles": 752,
+   "fp_tiles": 4,
+   "pairs": 0,
+   "expected": 0.046,
+   "p": 1.0
+  },
+  {
+   "slide": "test_035",
+   "tiles": 1439,
+   "fp_tiles": 7,
+   "pairs": 1,
+   "expected": 0.1,
+   "p": 0.0998003992015968
+  },
+  {
+   "slide": "test_037",
+   "tiles": 1246,
+   "fp_tiles": 3,
+   "pairs": 0,
+   "expected": 0.014,
+   "p": 1.0
+  },
+  {
+   "slide": "test_041",
+   "tiles": 1573,
+   "fp_tiles": 4,
+   "pairs": 0,
+   "expected": 0.026,
+   "p": 1.0
+  },
+  {
+   "slide": "test_042",
+   "tiles": 5666,
+   "fp_tiles": 70,
+   "pairs": 20,
+   "expected": 3.28,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_044",
+   "tiles": 819,
+   "fp_tiles": 13,
+   "pairs": 4,
+   "expected": 0.656,
+   "p": 0.005988023952095809
+  },
+  {
+   "slide": "test_045",
+   "tiles": 736,
+   "fp_tiles": 3,
+   "pairs": 1,
+   "expected": 0.032,
+   "p": 0.033932135728542916
+  },
+  {
+   "slide": "test_047",
+   "tiles": 1188,
+   "fp_tiles": 4,
+   "pairs": 0,
+   "expected": 0.032,
+   "p": 1.0
+  },
+  {
+   "slide": "test_050",
+   "tiles": 1856,
+   "fp_tiles": 10,
+   "pairs": 0,
+   "expected": 0.162,
+   "p": 1.0
+  },
+  {
+   "slide": "test_053",
+   "tiles": 3538,
+   "fp_tiles": 97,
+   "pairs": 43,
+   "expected": 9.648,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_054",
+   "tiles": 1214,
+   "fp_tiles": 3,
+   "pairs": 0,
+   "expected": 0.014,
+   "p": 1.0
+  },
+  {
+   "slide": "test_055",
+   "tiles": 623,
+   "fp_tiles": 42,
+   "pairs": 36,
+   "expected": 9.454,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_056",
+   "tiles": 2021,
+   "fp_tiles": 13,
+   "pairs": 1,
+   "expected": 0.218,
+   "p": 0.1936127744510978
+  },
+  {
+   "slide": "test_057",
+   "tiles": 549,
+   "fp_tiles": 2,
+   "pairs": 0,
+   "expected": 0.01,
+   "p": 1.0
+  },
+  {
+   "slide": "test_058",
+   "tiles": 2362,
+   "fp_tiles": 7,
+   "pairs": 0,
+   "expected": 0.05,
+   "p": 1.0
+  },
+  {
+   "slide": "test_059",
+   "tiles": 1498,
+   "fp_tiles": 5,
+   "pairs": 0,
+   "expected": 0.048,
+   "p": 1.0
+  },
+  {
+   "slide": "test_060",
+   "tiles": 496,
+   "fp_tiles": 12,
+   "pairs": 2,
+   "expected": 0.826,
+   "p": 0.18363273453093812
+  },
+  {
+   "slide": "test_062",
+   "tiles": 431,
+   "fp_tiles": 5,
+   "pairs": 0,
+   "expected": 0.128,
+   "p": 1.0
+  },
+  {
+   "slide": "test_063",
+   "tiles": 1527,
+   "fp_tiles": 5,
+   "pairs": 1,
+   "expected": 0.038,
+   "p": 0.03992015968063872
+  },
+  {
+   "slide": "test_070",
+   "tiles": 750,
+   "fp_tiles": 2,
+   "pairs": 0,
+   "expected": 0.01,
+   "p": 1.0
+  },
+  {
+   "slide": "test_076",
+   "tiles": 1821,
+   "fp_tiles": 12,
+   "pairs": 2,
+   "expected": 0.254,
+   "p": 0.023952095808383235
+  },
+  {
+   "slide": "test_077",
+   "tiles": 2400,
+   "fp_tiles": 35,
+   "pairs": 10,
+   "expected": 1.704,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_080",
+   "tiles": 1333,
+   "fp_tiles": 22,
+   "pairs": 6,
+   "expected": 1.172,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_081",
+   "tiles": 1177,
+   "fp_tiles": 4,
+   "pairs": 1,
+   "expected": 0.042,
+   "p": 0.043912175648702596
+  },
+  {
+   "slide": "test_083",
+   "tiles": 463,
+   "fp_tiles": 3,
+   "pairs": 0,
+   "expected": 0.028,
+   "p": 1.0
+  },
+  {
+   "slide": "test_085",
+   "tiles": 607,
+   "fp_tiles": 12,
+   "pairs": 3,
+   "expected": 0.718,
+   "p": 0.04790419161676647
+  },
+  {
+   "slide": "test_086",
+   "tiles": 1404,
+   "fp_tiles": 18,
+   "pairs": 5,
+   "expected": 0.772,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_088",
+   "tiles": 680,
+   "fp_tiles": 12,
+   "pairs": 4,
+   "expected": 0.67,
+   "p": 0.011976047904191617
+  },
+  {
+   "slide": "test_089",
+   "tiles": 1257,
+   "fp_tiles": 5,
+   "pairs": 1,
+   "expected": 0.042,
+   "p": 0.043912175648702596
+  },
+  {
+   "slide": "test_091",
+   "tiles": 446,
+   "fp_tiles": 2,
+   "pairs": 0,
+   "expected": 0.01,
+   "p": 1.0
+  },
+  {
+   "slide": "test_093",
+   "tiles": 927,
+   "fp_tiles": 10,
+   "pairs": 3,
+   "expected": 0.3,
+   "p": 0.005988023952095809
+  },
+  {
+   "slide": "test_095",
+   "tiles": 1268,
+   "fp_tiles": 46,
+   "pairs": 28,
+   "expected": 6.248,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_096",
+   "tiles": 361,
+   "fp_tiles": 2,
+   "pairs": 0,
+   "expected": 0.018,
+   "p": 1.0
+  },
+  {
+   "slide": "test_098",
+   "tiles": 1488,
+   "fp_tiles": 32,
+   "pairs": 3,
+   "expected": 2.136,
+   "p": 0.3592814371257485
+  },
+  {
+   "slide": "test_101",
+   "tiles": 1818,
+   "fp_tiles": 20,
+   "pairs": 3,
+   "expected": 0.702,
+   "p": 0.03592814371257485
+  },
+  {
+   "slide": "test_103",
+   "tiles": 1007,
+   "fp_tiles": 2,
+   "pairs": 0,
+   "expected": 0.0,
+   "p": 1.0
+  },
+  {
+   "slide": "test_109",
+   "tiles": 1351,
+   "fp_tiles": 24,
+   "pairs": 3,
+   "expected": 1.45,
+   "p": 0.15768463073852296
+  },
+  {
+   "slide": "test_111",
+   "tiles": 348,
+   "fp_tiles": 2,
+   "pairs": 0,
+   "expected": 0.014,
+   "p": 1.0
+  },
+  {
+   "slide": "test_112",
+   "tiles": 889,
+   "fp_tiles": 5,
+   "pairs": 0,
+   "expected": 0.064,
+   "p": 1.0
+  },
+  {
+   "slide": "test_118",
+   "tiles": 801,
+   "fp_tiles": 5,
+   "pairs": 4,
+   "expected": 0.09,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_120",
+   "tiles": 2282,
+   "fp_tiles": 36,
+   "pairs": 9,
+   "expected": 2.068,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_125",
+   "tiles": 1851,
+   "fp_tiles": 24,
+   "pairs": 7,
+   "expected": 1.022,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_126",
+   "tiles": 1661,
+   "fp_tiles": 5,
+   "pairs": 1,
+   "expected": 0.05,
+   "p": 0.0499001996007984
+  },
+  {
+   "slide": "test_127",
+   "tiles": 3299,
+   "fp_tiles": 20,
+   "pairs": 0,
+   "expected": 0.374,
+   "p": 1.0
+  },
+  {
+   "slide": "test_128",
+   "tiles": 434,
+   "fp_tiles": 18,
+   "pairs": 14,
+   "expected": 2.218,
+   "p": 0.001996007984031936
+  },
+  {
+   "slide": "test_129",
+   "tiles": 514,
+   "fp_tiles": 5,
+   "pairs": 0,
+   "expected": 0.126,
+   "p": 1.0
+  },
+  {
+   "slide": "test_130",
+   "tiles": 906,
+   "fp_tiles": 6,
+   "pairs": 0,
+   "expected": 0.098,
+   "p": 1.0
+  }
+ ]
+}

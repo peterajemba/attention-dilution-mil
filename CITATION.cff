@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Attention dilution in slide-level pathology: code and results"
+authors:
+  - family-names: Ajemba
+    given-names: Peter
+    orcid: "https://orcid.org/0009-0006-4970-6401"
+version: 1.0.0
+license: MIT

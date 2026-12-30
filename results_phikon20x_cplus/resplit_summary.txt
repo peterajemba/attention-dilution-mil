@@ -1,0 +1,4 @@
+att | one group | 20 re-splits: cov_neg 0.91 (range 0.83-0.99) cov_micro 0.83 cov_macro 1.00 refer 0.38
+att | size bins | 20 re-splits: cov_neg 0.93 (range 0.84-0.99) cov_micro 0.84 cov_macro 1.00 refer 0.43
+dual | one group | 20 re-splits: cov_neg 0.91 (range 0.81-0.99) cov_micro 0.82 cov_macro 0.99 refer 0.34
+dual | size bins | 20 re-splits: cov_neg 0.94 (range 0.86-1.00) cov_micro 0.91 cov_macro 0.99 refer 0.66
